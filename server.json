@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.repocanvas/repocanvas",
+  "title": "RepoCanvas",
+  "description": "Local visual workspace & MCP App launcher for AI coding tools. Runs locally on 127.0.0.1.",
+  "version": "0.1.1",
+  "websiteUrl": "https://repocanvas.com",
+  "icons": [
+    {
+      "src": "https://repocanvas.com/brand/logo-mark-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "light"
+    },
+    {
+      "src": "https://repocanvas.com/brand/logo-mark-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://repocanvas.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://repocanvas.com/favicon-96x96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "repocanvas",
+      "version": "0.1.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp",
+          "description": "Start RepoCanvas MCP server over stdio."
+        }
+      ]
+    }
+  ]
+}

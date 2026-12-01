@@ -1,0 +1,55 @@
+{
+  "name": "repocanvas",
+  "mcpName": "com.repocanvas/repocanvas",
+  "version": "0.1.1",
+  "description": "Local visual workspace & MCP App launcher for AI coding tools. Runs locally on 127.0.0.1.",
+  "homepage": "https://repocanvas.com",
+  "bugs": {
+    "url": "https://repocanvas.com/docs/troubleshooting"
+  },
+  "author": "RepoCanvas <https://repocanvas.com>",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "repocanvas": "bin/repocanvas.mjs"
+  },
+  "files": [
+    "bin",
+    "assets",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "mcp-apps",
+    "model-context-protocol",
+    "cursor",
+    "claude-code",
+    "vscode",
+    "windsurf",
+    "antigravity",
+    "codex",
+    "ai-coding",
+    "visual-workspace",
+    "visual-feedback",
+    "ui-annotation",
+    "devtools",
+    "localhost",
+    "data-flow",
+    "vibe-coding",
+    "repocanvas"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/block9team/repocanvas-mcp.git"
+  }
+}
